@@ -18,7 +18,7 @@ See how [a minor change](#examples) to your commit message style can make a diff
 
 ### Merge Commit
 <pre>
-merge: '<b>&lt;source branch name&gt;</b>' to '<b>&lt;target branch name&gt;</b>'
+merge: '<b>&lt;source branch name&gt;</b>' into '<b>&lt;target branch name&gt;</b>'
 </pre>
 <sup>Follows default git merge message</sup>
 
@@ -116,7 +116,5 @@ The `footer` should contain any information about **Breaking Changes** and is al
 - https://www.conventionalcommits.org/
 - https://github.com/angular/angular/blob/master/CONTRIBUTING.md
 - http://karma-runner.github.io/1.0/dev/git-commit-msg.html
-<br>
-
 - https://github.com/github/platform-samples/tree/master/pre-receive-hooks  
 - https://github.community/t5/GitHub-Enterprise-Best-Practices/Using-pre-receive-hooks-in-GitHub-Enterprise/ba-p/13863
